@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <meta name="description" content="Find your next favorite read at Folio & Fern, an independent online bookshop for curious minds.">
+  <title>Folio &amp; Fern — Books for the curious</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="book-catalog.js" defer></script><script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">A little something for your next chapter — <strong>free shipping on orders over $40</strong></div>
+  <header class="site-header"><div class="container nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">f.</span> folio &amp; fern</a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="features.html">Features</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-tools">
+      <form class="site-search" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+        <input class="site-search-input" type="search" placeholder="Find a book..." aria-label="Search books and pages" autocomplete="off">
+        <div class="search-results" role="listbox" aria-label="Search results"></div>
+      </form>
+      <a class="bag-link" href="bag.html" aria-label="Shopping bag, 0 items"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span class="cart-count">0</span></a>
+    </div>
+  </div></header>
+  <main>
+    <section class="hero"><div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Your independent bookshop</span>
+        <h1>Find a little <em>magic</em> between the pages.</h1>
+        <p>Thoughtful reads for slow mornings, late nights, and everything in between. Meet your next can’t-put-it-down.</p>
+        <div class="button-row"><a class="button" href="services.html#collection">Explore the collection <span>→</span></a><a class="text-link" href="about.html">Our little story <span>↗</span></a></div>
+        <div class="reader-note"><div class="avatars" aria-hidden="true"><span>J</span><span>M</span><span>A</span></div><span>Loved by readers in 40+ countries</span></div>
+      </div>
+      <div class="hero-art">
+        <a class="hero-photo" href="gallery.html" aria-label="Explore the Folio and Fern gallery"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Sunlit shelves filled with books" fetchpriority="high"></a>
+        <span class="hero-sticker">Good books.<br>Good days.</span>
+        <a class="floating-note" href="features.html"><span class="note-icon">✦</span><span><strong>Picked with care</strong><small>Every story has a home here</small></span></a>
+      </div>
+    </div></section>
+    <div class="trust-row"><div class="container trust-inner"><span class="trust-label">A better kind of bookshop</span><span>✧ Independent &amp; reader-first</span><span>↗ Carefully packed, worldwide</span><span>♡ Chosen by real book lovers</span></div></div>
+    <section class="section" id="collection"><div class="container">
+      <div class="section-heading"><div><span class="eyebrow">A shelf worth getting lost in</span><h2>Stories to fall into</h2></div><a class="text-link" href="services.html">See all books <span>→</span></a></div>
+      <div class="shop-tools"><div class="filters" aria-label="Filter books"><button class="filter-chip active" data-filter="all">All books</button><button class="filter-chip" data-filter="Fiction">Fiction</button><button class="filter-chip" data-filter="Non-fiction">Non-fiction</button><button class="filter-chip" data-filter="Poetry">Poetry</button><button class="filter-chip" data-filter="Bestseller">Bestsellers</button></div><label class="catalog-search"><span aria-hidden="true">⌕</span><input id="book-search" type="search" placeholder="Search title or author..." aria-label="Search the book collection"></label></div>
+      <div class="book-grid" id="book-grid" aria-live="polite"></div>
+      <div class="center-action"><a class="button button-outline" href="services.html#collection">Browse the whole shelf <span>→</span></a></div>
+    </div></section>
+    <section class="newsletter-band"><div class="container newsletter-inner"><div><span class="eyebrow">A letter for book people</span><h2>Good stories, straight to your inbox.</h2><p>Monthly reading inspiration, staff picks, and little bookish joys.</p></div><a class="button button-light" href="contact.html?subject=The%20reading%20letter">Count me in <span>→</span></a></div></section>
+    <section class="section section-tight"><div class="container feature-strip"><a class="feature-tile" href="features.html"><span class="tile-icon">✦</span><span><strong>Thoughtfully curated</strong><small>Picked by people who read</small></span><span class="tile-arrow">↗</span></a><a class="feature-tile" href="services.html#gift-wrapping"><span class="tile-icon">✿</span><span><strong>Made for gifting</strong><small>Beautifully wrapped with care</small></span><span class="tile-arrow">↗</span></a><a class="feature-tile" href="contact.html?subject=Book%20recommendation"><span class="tile-icon">♡</span><span><strong>Real reader help</strong><small>Recommendations, made personal</small></span><span class="tile-arrow">↗</span></a></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-main"><div><a class="brand brand-footer" href="index.html"><span class="brand-mark">f.</span> folio &amp; fern</a><p class="footer-about">A little independent bookshop for curious minds and well-loved pages.</p></div><div><h2>Explore</h2><a href="about.html">Our story</a><a href="services.html">Bookshop</a><a href="features.html">Why Folio &amp; Fern</a></div><div><h2>Come say hello</h2><a href="gallery.html">The gallery</a><a href="contact.html">Contact us</a><a href="mailto:hello@folioandfern.com">Email the booksellers</a></div><div class="social-links"><h2>Find your people</h2><a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">ig <span>Instagram</span></a><a href="https://www.pinterest.com/" target="_blank" rel="noreferrer" aria-label="Pinterest">p <span>Pinterest</span></a></div></div><div class="container footer-bottom"><span>© <span data-year></span> Folio &amp; Fern. Made for the love of reading.</span><a href="contact.html">Questions? We’re all ears.</a></div></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
+
