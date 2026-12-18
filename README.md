@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Folio & Fern
 
 ## Run the local Python backend
@@ -19,3 +20,6 @@ This standard-library server is for local development, not public production hos
 ```powershell
 py -m unittest test_server.py
 ```
+=======
+# practicerepo_for-the-understanding
+>>>>>>> a91c29787ef807c09e6b1e7743d3515b85c3466c
